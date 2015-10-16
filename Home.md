@@ -1,0 +1,3 @@
+# Welcome to the default-parent wiki!
+
+The default-parent contains a basic set of plugins that can be used for maven projects: sorted pom, validating content, code formatter, check test coverage, and many more. Over many years of development I figured out that a bad project setup costs more and more time the longer the projects live and adding rules to old projects costs much more time than if you would have had them right from the start. Furthermore you always spend a lot of time to setup such a parent for every single project. One pragamatic solution to avoid that waste of time is the default-parent. 
